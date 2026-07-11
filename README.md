@@ -4,7 +4,7 @@ Notesyy is an AI-powered study companion that transforms scattered academic reso
 
 Instead of functioning as a chatbot, Notesyy is designed around the way students actually revise. Upload your semester notes, organize them subject-wise, select a unit, choose a study mode, and let AI generate complete revision material tailored to your learning style.
 
-#Demo Video
+Demo Video
 https://youtu.be/h-Yg4Dkb1sI
 ---
 
