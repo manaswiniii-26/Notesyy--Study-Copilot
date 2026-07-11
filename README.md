@@ -173,7 +173,7 @@ cd Notesyy
 ### Frontend
 
 ```bash
-cd frontend
+cd notesyy-dashboard
 
 npm install
 
